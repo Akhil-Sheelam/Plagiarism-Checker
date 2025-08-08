@@ -29,6 +29,10 @@ def check_plagiarism():
             plagiarism_results.add(score)
     return plagiarism_results
 
+print("\nPlagiarism Report:\n")
+print("{:<20} {:<20} {:<10}".format("File A", "File B", "Similarity"))
+print("-" * 50)
 
-for data in check_plagiarism():
-    print(data)
+for file_a, file_b, score in check_plagiarism():
+    print("{:<20} {:<20} {:.2f}".format(file_a, file_b, score))
+
