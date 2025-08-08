@@ -1,8 +1,6 @@
 # Plagiarism-checker-Python
 
-This repo consists of a source code of a Python script which detects plagiarism in a textual document using **cosine similarity**.
-
-[![Become a patron](pictures/become_a_patron_button.png)](https://www.patreon.com/kalebujordan)
+This repo consists of a source code of a Python script which detects plagiarism in a textual document using **cosine similarity**
 
 ## How is it Done?
 
@@ -48,7 +46,7 @@ Would you like to use a Python library instead to help you compare strings and d
 
 ## Explore it 
 
-Explore it and twist it to your own use case. In case of any questions feel free to reach me directly at *isaackeinstein@gmail.com*.
+Explore it and twist it to your own use case. In case of any questions feel free to reach me directly at *mailmeakhilsheelam@gmail.com*.
 
 ## Issues
 
@@ -63,6 +61,3 @@ If you have something to add, I welcome pull requests on improvement; your helpf
 
 If you find this repo useful, give it a star so that many people can get to know it.
 
-## Credits
-
-All the credit goes to [kalebu](https://github.com/kalebu).
